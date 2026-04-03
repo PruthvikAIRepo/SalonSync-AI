@@ -1,0 +1,29 @@
+# Core Framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+pydantic-settings==2.3.4
+
+# Database
+sqlalchemy[asyncio]==2.0.31
+asyncpg==0.29.0
+alembic==1.13.1
+
+# Task Queue
+celery[redis]==5.4.0
+redis==5.0.7
+
+# Meta / Facebook SDK
+facebook-business==19.0.3
+httpx==0.27.0
+
+# AI Providers
+anthropic==0.28.0
+openai==1.35.0
+
+# Utilities
+python-dotenv==1.0.1
+python-multipart==0.0.9
+
+# Security
+cryptography==42.0.8
